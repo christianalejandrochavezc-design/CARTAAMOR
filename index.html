@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Isis Mi Amor ❤️</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    /* Pantalla inicial */
+    #inicio{
+        position:absolute;
+        width:100%;
+        height:100%;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-direction:column;
+        background: #ff9a9e;
+        color:white;
+        text-align:center;
+    }
+
+    #inicio h1{
+        font-size:2.5rem;
+        padding:20px;
+    }
+
+    #inicio button{
+        padding:15px 30px;
+        font-size:1.2rem;
+        border:none;
+        border-radius:10px;
+        background:white;
+        color:#ff6f91;
+        cursor:pointer;
+    }
+
+    /* Carta */
+    #carta{
+        display:none;
+        width:90%;
+        max-width:400px;
+        height:80vh;
+        background:white;
+        border-radius:15px;
+        padding:20px;
+        overflow-y:auto;
+        box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    #texto{
+        font-size:1.2rem;
+        line-height:1.6;
+        white-space:pre-line;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- Pantalla inicial -->
+<div id="inicio">
+    <h1>HOLAA MI AMOOR COMO TASSS 💖<br>¿Lista para leer omg ?</h1>
+    <button onclick="iniciar()">PICALE AKI MI AMOR</button>
+</div>
+
+<!-- Carta -->
+<div id="carta">
+    <div id="texto"></div>
+</div>
+
+<!-- Música -->
+<audio id="musica" loop>
+    <source src="loveshine.mpeg" type="audio/mpeg">
+</audio>
+
+<script>
+
+const mensaje = `Hola mi amor 💖
+
+Quería hacerte algo especial, algo que quiza ya te eh dado
+pero esta vez volviendo a recordarte lo mucho vales para mi
+
+Cada palabra que estás leyendo viene desde mi corazon
+quiza no me sabria expresar bien pero ahi te va mi amoor
+
+Sabes... Eres lo mejor que me a pasado, eres todo para mi
+Tu llegada a mi vida fue muy random y eso lo hace unico JSJSJ
+Desde que tu llegaste eh podido ver lo mucho que alguien puede amar
+Asi de intenso como tu lo haces conmigo y creeme que si tu me amas asi 
+Yo sere lo doble de eso.
+
+Sueño con el día en el que porfin nos vieramos en persona
+Para poder sentir aun mas y ver cuanto nos amamosss
+Se que somos muy jovenes para un amor tan grande como el que soñamos
+Pero eso algun dia cambiara, Mi amoor desde que estas conmigo
+Mis mañanas son mas calidas mas bonitas, despertar y ver ese mensajito tuyo 
+Me llenan el alma de amor de saber que le intereso mucho a alguien
+Y ese alguien seas TU mi amoor.
+
+Quiza por el momento no eh logrado ser un super novio
+Pero de los errores se aprende nos es asi ? JSJSJ
+Te amare por muchos años, siglos, decadas Y si es posible
+Para toda la vida hasta que muera ❤️
+
+Aunque la distancia se levante entre nosotros
+Como un mar imposible, mi corazon cruza cada noche
+Para encontar en silencio.
+Porque amar de lejos tambien es una forma de abrazar
+Con el alma, de esperar con paciencia, y de sentir que,
+Aunque no estes aqui, Vives en cada latido mio.
+
+Despues de la poesia mi amoor, TE AMO MUSHOOO MUSHOOO? BASTANTE
+DE AQUI HASTA EL UNIVERSO NO ENCONTRADO, DE VRDD QUE TE AMO BASTANTE
+MI BEBITA BELLA.
+
+Y bueno hemos terminado my love Espero te haya gustado, Y esto 
+No es nada de lo que en vrdd me muero por demostrarte
+Sin mas mi amorcito, NOS VEMOS EN EL PROXIMO HTML <3
+no sabras por que html JJSJSJSJS tiamo.
+`;
+
+let i = 0;
+
+function escribirTexto(){
+    if(i < mensaje.length){
+        document.getElementById("texto").innerHTML += mensaje.charAt(i);
+        i++;
+        setTimeout(escribirTexto, 40);
+    }
+}
+
+function iniciar(){
+    document.getElementById("inicio").style.display = "none";
+    document.getElementById("carta").style.display = "block";
+
+    document.getElementById("musica").play();
+    escribirTexto();
+}
+
+</script>
+
+</body>
+</html>
